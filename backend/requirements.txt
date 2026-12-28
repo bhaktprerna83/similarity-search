@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pydantic
+pytest<9
+httpx
+PyJWT[crypto]
+redis
+prometheus-client
+requests

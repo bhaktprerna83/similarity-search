@@ -10,7 +10,7 @@ description: Phased development skill for building the Solari Ticket Similarity 
 # Ticket Similarity Development Skill
 
 ## Instructions
-1. Always inspect `context/project-context.md` and `context/tickets-schema.md` before writing code or tests.
+1. Always inspect `docs/project-context.md` and `docs/tickets-schema.md` before writing code or tests.
 2. Build in strict phase order:
    - **Phase A:** `docker-compose.yml` (Qdrant) + idempotent seed script for `tickets.json`.
    - **Phase B:** FastAPI service + LangGraph 4-node graph (`normalize_and_embed`, `hybrid_retrieve`, `confidence_gate`, `format_or_fallback`).

@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "subject": "Recent transactions missing after nightly sync",
+      "description": "The latest transactions are missing because source exports use local time while the sync window uses UTC.",
+      "expected": ["T-1104", "T-1401"],
+      "no_match": false
+    },
+    {
+      "subject": "Salesforce opportunity data no longer updates",
+      "description": "The revenue dashboard has not refreshed Salesforce opportunities for three days.",
+      "expected": ["T-1101"],
+      "no_match": false
+    },
+    {
+      "subject": "Snowflake warehouse sync fails with auth error",
+      "description": "Connector throws invalid JWT authentication errors when pulling daily retail tables from Snowflake.",
+      "expected": [],
+      "no_match": true
+    }
+  ]
+}

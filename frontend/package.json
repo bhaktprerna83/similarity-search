@@ -1,0 +1,25 @@
+{
+  "name": "solari-ticket-similarity",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "oidc-client-ts": "^3.5.0",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "latest",
+    "vite": "^8.4.6"
+  }
+}
